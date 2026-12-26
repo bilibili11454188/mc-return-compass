@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+logoFile="logo.png"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="归途罗盘 (Return Compass)"
+authors="${mod_authors}"
+description='''添加物品「归途罗盘」：在任意其他维度右键即可返回主世界，优先前往主世界重生点，没有有效重生点时返回主世界出生点。'''
+displayTest="MATCH_VERSION"
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

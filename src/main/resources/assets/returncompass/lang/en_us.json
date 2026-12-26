@@ -1,0 +1,8 @@
+{
+  "item.returncompass.return_compass": "Return Compass",
+  "item.returncompass.return_compass.tooltip": "Right-click in another dimension to return to the Overworld",
+  "item.returncompass.return_compass.tooltip2": "Prioritizes your Overworld respawn point, otherwise world spawn",
+  "message.returncompass.already_overworld": "You are already in the Overworld!",
+  "message.returncompass.teleport_success": "Returned to the Overworld",
+  "message.returncompass.teleport_failed": "Teleport failed: cross-dimension travel was blocked by another mod"
+}

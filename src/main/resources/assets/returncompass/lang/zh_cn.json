@@ -1,0 +1,8 @@
+{
+  "item.returncompass.return_compass": "归途罗盘",
+  "item.returncompass.return_compass.tooltip": "在其他维度右键：传送回主世界",
+  "item.returncompass.return_compass.tooltip2": "优先前往主世界重生点，否则前往主世界出生点",
+  "message.returncompass.already_overworld": "你已经在主世界了！",
+  "message.returncompass.teleport_success": "已返回主世界",
+  "message.returncompass.teleport_failed": "传送失败：跨维度传送被其他模组阻止"
+}

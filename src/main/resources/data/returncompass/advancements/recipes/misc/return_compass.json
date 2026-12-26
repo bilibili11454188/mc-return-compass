@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:compass"]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "returncompass:return_compass"
+      }
+    }
+  },
+  "requirements": [
+    ["has_compass", "has_the_recipe"]
+  ],
+  "rewards": {
+    "recipes": ["returncompass:return_compass"]
+  }
+}
