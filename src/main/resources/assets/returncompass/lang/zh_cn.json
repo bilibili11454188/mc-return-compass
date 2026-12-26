@@ -1,8 +1,16 @@
 {
   "item.returncompass.return_compass": "归途罗盘",
   "item.returncompass.return_compass.tooltip": "在其他维度右键：传送回主世界",
-  "item.returncompass.return_compass.tooltip2": "优先前往主世界重生点，否则前往主世界出生点",
+  "item.returncompass.return_compass.tooltip2": "优先：归途锚点 → 主世界床重生点 → 世界出生点",
+  "item.returncompass.return_compass.anchor": "归途锚点：%s, %s, %s",
+  "item.returncompass.return_compass.anchor_hint": "在主世界潜行 + 右键：记录归途锚点",
   "message.returncompass.already_overworld": "你已经在主世界了！",
+  "message.returncompass.already_overworld_hint": "你已经在主世界了！潜行 + 右键可记录归途锚点",
+  "message.returncompass.anchor_recorded": "已记录归途锚点：%s, %s, %s",
+  "message.returncompass.dimension_disabled": "此维度无法使用归途罗盘",
   "message.returncompass.teleport_success": "已返回主世界",
-  "message.returncompass.teleport_failed": "传送失败：跨维度传送被其他模组阻止"
+  "message.returncompass.teleport_failed": "传送失败：跨维度传送被其他模组阻止",
+  "command.returncompass.cleared": "已清除 %s 个归途罗盘的归途锚点",
+  "command.returncompass.no_anchor": "背包中没有已记录锚点的归途罗盘",
+  "command.returncompass.player_only": "该命令只能由玩家执行"
 }

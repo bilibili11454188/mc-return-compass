@@ -1,8 +1,16 @@
 {
   "item.returncompass.return_compass": "Return Compass",
   "item.returncompass.return_compass.tooltip": "Right-click in another dimension to return to the Overworld",
-  "item.returncompass.return_compass.tooltip2": "Prioritizes your Overworld respawn point, otherwise world spawn",
+  "item.returncompass.return_compass.tooltip2": "Priority: return anchor -> Overworld bed respawn -> world spawn",
+  "item.returncompass.return_compass.anchor": "Return anchor: %s, %s, %s",
+  "item.returncompass.return_compass.anchor_hint": "Sneak + right-click in the Overworld to set a return anchor",
   "message.returncompass.already_overworld": "You are already in the Overworld!",
+  "message.returncompass.already_overworld_hint": "You are already in the Overworld! Sneak + right-click to set a return anchor",
+  "message.returncompass.anchor_recorded": "Return anchor set: %s, %s, %s",
+  "message.returncompass.dimension_disabled": "The Return Compass cannot be used in this dimension",
   "message.returncompass.teleport_success": "Returned to the Overworld",
-  "message.returncompass.teleport_failed": "Teleport failed: cross-dimension travel was blocked by another mod"
+  "message.returncompass.teleport_failed": "Teleport failed: cross-dimension travel was blocked by another mod",
+  "command.returncompass.cleared": "Cleared the return anchor from %s Return Compass(es)",
+  "command.returncompass.no_anchor": "No Return Compass with a recorded anchor in your inventory",
+  "command.returncompass.player_only": "This command can only be run by a player"
 }
